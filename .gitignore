@@ -1,0 +1,67 @@
+# Sony_MCRE
+
+# Private/local research workspace
+Private sandbox/
+
+# Vendor/source artifacts: keep local, track metadata only
+source_files/*
+!source_files/README.md
+!source_files/SHA256SUMS.txt
+!source_files/manifest.json
+
+# Reverse-engineering / generated artifacts
+*.pcap
+*.pcapng
+*.dmp
+*.dump
+*.core
+*.img
+*.bin
+*.elf
+*.so
+*.dll
+*.exe
+*.dmg
+*.DAT
+*.dat
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
+
+# Ghidra / IDA / Binary Ninja
+*.gpr
+*.rep/
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.i64
+*.bndb
+
+# Python / tooling residue
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated local reports / scratch
+*_out/
+*_bundle.zip
+reports_local/
+scratch/
+tmp/
+temp/

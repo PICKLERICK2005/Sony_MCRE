@@ -1,0 +1,8 @@
+# Sony_MCRE local source artifact SHA-256 manifest
+#
+# Entries: exact lowercase SHA-256, two spaces, filename.
+3c5e549c690fbbf4cdc5f98d5f6f03445c5a9cfc2cd1a442d3ebd64eaebf5b4f  BODYDATA.DAT
+58dd75442cdb87de14591ee02a8ee14e3b94221a480b1175c06a8e2fe09932b4  elpspacc.tar.gz
+08700a4967e318bb01374f47e3d1e0096953a4047243b52517c32af6751db54d  linux-kernel.tar.gz
+2d1b4431d12fef2244826d9dbd56be1633a2cf6bd9ff104905fef17cb7109784  Update_ILMEFX3V300.dmg
+06527776339e93135c1c7a2e1d69ee7b250d3ac3dc33d54ab9c2eef038ea3dcd  Update_ILMEFX3V300.zip

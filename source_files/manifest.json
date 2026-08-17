@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "project": "Sony_MCRE",
+  "notes": [
+    "Vendor/source files are local-only and are not redistributed by this repository.",
+    "Null hash/size fields must be completed locally before the artifact is used as evidence in a published finding."
+  ],
+  "artifacts": [
+    {
+      "file": "BODYDATA.DAT",
+      "artifact_type": "official_firmware",
+      "model": "ILME-FX3A",
+      "firmware_version": "2.02",
+      "size_bytes": 786758048,
+      "sha256": "3c5e549c690fbbf4cdc5f98d5f6f03445c5a9cfc2cd1a442d3ebd64eaebf5b4f",
+      "origin": "Sony official firmware download",
+      "redistributed": false,
+      "research_role": "Primary CXD90057 firmware image used for DAT/FDAT and crypto-boundary analysis",
+      "status": "verified"
+    },
+    {
+      "file": "elpspacc.tar.gz",
+      "artifact_type": "official_oss_source",
+      "model": "ILME-FX3A",
+      "firmware_version": "2.00 source release",
+      "size_bytes": 43358,
+      "sha256": "58dd75442cdb87de14591ee02a8ee14e3b94221a480b1175c06a8e2fe09932b4",
+      "origin": "Sony Open Source Software distribution",
+      "redistributed": false,
+      "research_role": "SPAcc driver / crypto-accelerator interface analysis",
+      "status": "verified"
+    },
+    {
+      "file": "linux-kernel.tar.gz",
+      "artifact_type": "official_oss_source",
+      "model": "ILME-FX3A",
+      "firmware_version": "2.00 source release",
+      "size_bytes": 109983268,
+      "sha256": "08700a4967e318bb01374f47e3d1e0096953a4047243b52517c32af6751db54d",
+      "origin": "Sony Open Source Software distribution",
+      "redistributed": false,
+      "research_role": "CXD90057 kernel/device-tree/platform analysis",
+      "status": "verified"
+    },
+    {
+      "file": "Update_ILMEFX3V300.dmg",
+      "artifact_type": "official_legacy_updater",
+      "model": "ILME-FX3",
+      "firmware_version": "3.00 legacy updater",
+      "size_bytes": 2320215233,
+      "sha256": "2d1b4431d12fef2244826d9dbd56be1633a2cf6bd9ff104905fef17cb7109784",
+      "origin": "Sony official firmware download",
+      "redistributed": false,
+      "research_role": "macOS legacy updater comparison artifact",
+      "status": "verified"
+    },
+    {
+      "file": "Update_ILMEFX3V300.zip",
+      "artifact_type": "official_legacy_updater",
+      "model": "ILME-FX3",
+      "firmware_version": "3.00 legacy updater",
+      "size_bytes": 2327405686,
+      "sha256": "06527776339e93135c1c7a2e1d69ee7b250d3ac3dc33d54ab9c2eef038ea3dcd",
+      "origin": "Sony official firmware download",
+      "redistributed": false,
+      "research_role": "Windows legacy updater / FX3 2.04 and 2.05 payload analysis",
+      "status": "verified"
+    }
+  ]
+}
