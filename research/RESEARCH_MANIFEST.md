@@ -18,6 +18,8 @@
 | RM-015 | Seven tested Mira images share the `DATV, PROV, UDID, FDAT, DEND` sequence, user-FS layout, and main-firmware offset. | **OBSERVED** |
 | RM-016 | All seven protected bodies remain near-uniform high entropy and fail the CXD90045 first-block checksum. | **OBSERVED** |
 | RM-017 | No tested corpus image provides validated plaintext, a filesystem, or transitional protected-body behavior. | **OBSERVED** |
+| RM-018 | Public PMCA architecture-named `.dat` files are custom updater-shell payloads paired with model headers. | **CONFIRMED-PUBLIC** |
+| RM-019 | Issue #300 most likely refers to an unavailable CXD90057 custom updater-shell payload, not decrypted firmware plaintext, an FDAT body key, or a CXD90057 decryptor. | **INFERRED** |
 
 When a claim changes status, update both this manifest and its detailed finding.
 

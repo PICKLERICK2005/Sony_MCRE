@@ -12,10 +12,11 @@
 
 ### RE-001 — `CXD90057.dat` provenance
 
-- [ ] Determine which tool/workflow consumed `CXD90057.dat`.
+- [x] Identify the likely PMCA tool/workflow associated with architecture `.dat`
+      payloads.
 - [ ] Find an archived example, metadata, or independent reference if possible.
 - [ ] Search for analogous `CXD90045.dat` / older-generation artifacts.
-- [ ] Determine whether "extract" meant:
+- [x] Establish the best-supported interpretation of whether "extract" meant:
   - decrypted firmware component;
   - address/signature database;
   - platform resource;
@@ -24,9 +25,9 @@
 
 ### RE-002 — PMCA historical archaeology
 
-- [ ] Review Sony-PMCA-RE source/history around 2021–2023.
-- [ ] Review development builds and relevant historical commits.
-- [ ] Search forks/archives for CXD90057, Mira, senser/service changes, and new-menu
+- [x] Review Sony-PMCA-RE source/history around 2021–2023.
+- [x] Review relevant historical commits.
+- [x] Search materially divergent forks for CXD90057, Mira, senser/service changes, and new-menu
       generation work.
 - [ ] Separate updater-mode limitations from service-mode limitations.
 

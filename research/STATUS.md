@@ -21,6 +21,10 @@ Sony CXD90057 / BIONZ XR, initially focused on the FX3 / FX3A family.
 - A normalized seven-image Mira corpus shows the same DAT/FDAT layout, common
   metadata boundary, high-entropy body behavior, and CXD90045 checksum failure across
   FX3A, FX3, A7S III, Alpha 1, Alpha 7 IV, and FX30 samples.
+- Public PMCA `.dat` files are custom updater-shell payloads. `CXD90057.dat` is
+  **PARTIALLY IDENTIFIED** by inference as an analogous architecture-specific
+  payload, but it is not demonstrated to be decrypted firmware plaintext, an FDAT
+  body key, or a CXD90057 decryptor.
 
 ## Highest-value offline tracks
 

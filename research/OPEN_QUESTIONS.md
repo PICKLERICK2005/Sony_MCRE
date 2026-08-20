@@ -12,10 +12,11 @@
 
 ## `CXD90057.dat`
 
-6. What created/consumed `CXD90057.dat`?
-7. Does a `CXD90045.dat` analogue exist?
-8. Is the `.dat` a firmware component, patch/signature database, platform resource, or
-   something else?
+6. Did issue #300's author possess a private signed custom updater payload, or infer
+   the filename from PMCA's existing architecture-family naming convention?
+7. Did an unavailable development build ever contain `CXD90045.dat` or
+   `CXD90057.dat`?
+8. Can the inferred custom updater-payload role be independently corroborated?
 
 ## Plaintext acquisition
 
