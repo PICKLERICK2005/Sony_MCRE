@@ -1,0 +1,37 @@
+# Open questions
+
+## Firmware / cryptography
+
+1. What changed between the publicly known CXD90045 protected-body scheme and
+   CXD90057?
+2. Is CXD90057 FDAT framing fundamentally the same with a different protected key
+   path, or are additional transformations involved?
+3. Where is the effective update-body key selected/derived?
+4. What role does the separate `CRYPT_BOOT` platform clock/domain play?
+5. Which execution environment owns the relevant protected-key operation?
+
+## `CXD90057.dat`
+
+6. What created/consumed `CXD90057.dat`?
+7. Does a `CXD90045.dat` analogue exist?
+8. Is the `.dat` a firmware component, patch/signature database, platform resource, or
+   something else?
+
+## Plaintext acquisition
+
+9. Can an early BIONZ XR firmware expose a transitional format?
+10. Did any Sony OSS release expose more proprietary crypto glue?
+11. Can one proprietary Sony ELF/shared library be recovered without solving the full
+    FDAT body?
+12. Are any official updater/recovery packages materially different in plaintext
+    exposure?
+
+## Emulation
+
+13. Which camera-control responsibilities live in Linux userspace versus Sony AV/real-
+    time software?
+14. What IPC boundary joins those environments?
+15. What minimum set of Sony services/device stubs would be required to rehost a useful
+    camera-control process?
+16. Which recovered behaviors materially improve CrSDKPy/SPTFS beyond the existing
+    deterministic simulator?
