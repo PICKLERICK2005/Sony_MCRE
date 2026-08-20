@@ -9,3 +9,8 @@ b96a071c7f33921d56dac29df805baf59039051f8e8974271e4f40e0fbbedf15  firmware/ILME-
 3c5e549c690fbbf4cdc5f98d5f6f03445c5a9cfc2cd1a442d3ebd64eaebf5b4f  firmware/ILME-FX3A/2.02/BODYDATA.DAT
 58dd75442cdb87de14591ee02a8ee14e3b94221a480b1175c06a8e2fe09932b4  oss/ILME-FX3A/2.00/elpspacc.tar.gz
 08700a4967e318bb01374f47e3d1e0096953a4047243b52517c32af6751db54d  oss/ILME-FX3A/2.00/linux-kernel.tar.gz
+ceca5497e57e84547d163db5aedfa20296df51450dbd69eb1bd6a896f7e5767e  oss/ILCE-1/baseline/linux-kernel.tar.gz
+17606724ede883975dd4becf8d10ceb23a8357d726013b87d3bce79a3b0f067d  oss/ILCE-7M4/baseline/linux-kernel.tar.gz
+01667410a772a7f87610e1399f1f64144972b6cd12ad3570ff526655ba545550  oss/ILCE-7SM3/baseline/linux-kernel.tar.gz
+6d0a5c6cf01ad55e92048aac08bfd6ebc646513f220a58d0bcae6e9f2ce02a1c  oss/ILME-FX3/baseline/linux-kernel.tar.gz
+41b12164b6272c750f1ad1dd7c2e4d2f08e8b6d98e518cbca137a563378853cb  oss/ILME-FX30/baseline/linux-kernel.tar.gz

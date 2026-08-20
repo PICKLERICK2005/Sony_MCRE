@@ -18,6 +18,11 @@ source_files/
 |   |-- ILME-FX30/1.05/BODYDATA.DAT
 |   `-- ILME-FX3A/2.02/BODYDATA.DAT
 |-- oss/
+|   |-- ILCE-1/baseline/linux-kernel.tar.gz
+|   |-- ILCE-7M4/baseline/linux-kernel.tar.gz
+|   |-- ILCE-7SM3/baseline/linux-kernel.tar.gz
+|   |-- ILME-FX3/baseline/linux-kernel.tar.gz
+|   |-- ILME-FX30/baseline/linux-kernel.tar.gz
 |   `-- ILME-FX3A/2.00/
 |       |-- elpspacc.tar.gz
 |       `-- linux-kernel.tar.gz

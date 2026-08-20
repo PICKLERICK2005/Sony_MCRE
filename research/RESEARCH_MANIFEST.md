@@ -20,6 +20,8 @@
 | RM-017 | No tested corpus image provides validated plaintext, a filesystem, or transitional protected-body behavior. | **OBSERVED** |
 | RM-018 | Public PMCA architecture-named `.dat` files are custom updater-shell payloads paired with model headers. | **CONFIRMED-PUBLIC** |
 | RM-019 | Issue #300 most likely refers to an unavailable CXD90057 custom updater-shell payload, not decrypted firmware plaintext, an FDAT body key, or a CXD90057 decryptor. | **INFERRED** |
+| RM-020 | Six official Sony OSS kernels expose a common CXD90057 DTS, UDIF, PCIe, clock/reset, DMA, and SPAcc platform. | **CONFIRMED-PUBLIC** |
+| RM-021 | The compared kernels expose no camera-control protocol, proprietary plaintext component, or secure-key provisioning caller. | **OBSERVED** |
 
 When a claim changes status, update both this manifest and its detailed finding.
 

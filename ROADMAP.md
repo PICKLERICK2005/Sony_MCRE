@@ -62,11 +62,11 @@ difference. **Do not treat additional ciphertext as a brute-force path against A
 
 ### RE-004 — BIONZ XR crypto/platform comparison
 
-- [ ] Compare `elpspacc` releases across BIONZ XR cameras.
-- [ ] Compare CXD90057 device-tree/clock definitions.
-- [ ] Track `SEC_KEY`, `SK_LOAD`, `SK_KEY`, HSM/key-store, and related interfaces.
-- [ ] Search for release-to-release differences that expose more Sony-specific glue.
-- [ ] Distinguish ordinary Linux raw-key SPAcc use from protected/secure key paths.
+- [ ] Compare `elpspacc` releases across BIONZ XR cameras (only FX3A currently found).
+- [x] Compare CXD90057 device-tree/clock definitions across six official kernels.
+- [x] Track public `SEC_KEY`, `SK_LOAD`, `SK_KEY`, HSM/key-store references.
+- [x] Search the compared releases for additional Sony-specific glue.
+- [x] Distinguish ordinary Linux raw-key SPAcc use from the absent protected-key caller.
 
 ## Phase 4 — Plaintext foothold
 

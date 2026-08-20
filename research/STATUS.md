@@ -25,6 +25,11 @@ Sony CXD90057 / BIONZ XR, initially focused on the FX3 / FX3A family.
   **PARTIALLY IDENTIFIED** by inference as an analogous architecture-specific
   payload, but it is not demonstrated to be decrypted firmware plaintext, an FDAT
   body key, or a CXD90057 decryptor.
+- Six official Sony OSS kernels confirm a stable CXD90057 Linux platform. Public
+  interfaces include `/dev/spaccusr`, UDIF cdev/bdev/proc dispatch, DMA address
+  conversion, and PCIe helpers; proprietary camera consumers remain absent.
+- No proprietary plaintext component, secure-key caller, or camera-control IPC
+  definition was found in the compared releases.
 
 ## Highest-value offline tracks
 
