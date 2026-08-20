@@ -19,7 +19,8 @@
 
 ## Plaintext acquisition
 
-9. Can an early BIONZ XR firmware expose a transitional format?
+9. Can firmware earlier than the current seven-image corpus expose a transitional
+   format? No transition was observed in the present corpus.
 10. Did any Sony OSS release expose more proprietary crypto glue?
 11. Can one proprietary Sony ELF/shared library be recovered without solving the full
     FDAT body?

@@ -36,12 +36,12 @@
 
 Index earliest obtainable official firmware for:
 
-- [ ] ILCE-7SM3
-- [ ] ILME-FX3
+- [x] ILCE-7SM3
+- [x] ILME-FX3
 - [x] ILME-FX3A
-- [ ] ILCE-1
-- [ ] ILCE-7M4
-- [ ] ILME-FX30
+- [x] ILCE-1
+- [x] ILCE-7M4
+- [x] ILME-FX30
 
 Normalize:
 

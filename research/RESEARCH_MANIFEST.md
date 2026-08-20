@@ -15,6 +15,9 @@
 | RM-011 | The effective CXD90057 protected-body decrypt/verify path is likely camera-side. | **INFERRED** |
 | RM-012 | GitHub issue #300's `CXD90057.dat` claim is a potentially useful historical breadcrumb. | **UNVERIFIED-LEAD** |
 | RM-013 | Selective Linux userspace rehosting is credible if a proprietary CXD90057 ELF/shared library is recovered. | **INFERRED** |
+| RM-015 | Seven tested Mira images share the `DATV, PROV, UDID, FDAT, DEND` sequence, user-FS layout, and main-firmware offset. | **OBSERVED** |
+| RM-016 | All seven protected bodies remain near-uniform high entropy and fail the CXD90045 first-block checksum. | **OBSERVED** |
+| RM-017 | No tested corpus image provides validated plaintext, a filesystem, or transitional protected-body behavior. | **OBSERVED** |
 
 When a claim changes status, update both this manifest and its detailed finding.
 

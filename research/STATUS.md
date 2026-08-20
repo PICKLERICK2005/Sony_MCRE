@@ -18,14 +18,16 @@ Sony CXD90057 / BIONZ XR, initially focused on the FX3 / FX3A family.
   missing CXD90057 body key/decrypt path.
 - Public PMCA updater transport is already mature enough that re-reversing it is not a
   priority.
+- A normalized seven-image Mira corpus shows the same DAT/FDAT layout, common
+  metadata boundary, high-entropy body behavior, and CXD90045 checksum failure across
+  FX3A, FX3, A7S III, Alpha 1, Alpha 7 IV, and FX30 samples.
 
 ## Highest-value offline tracks
 
-1. `CXD90057.dat` provenance / historical PMCA archaeology.
-2. Earliest possible BIONZ XR firmware corpus.
-3. Cross-camera/cross-version Sony OSS differential.
-4. Recovery of one proprietary CXD90057 executable/library.
-5. Selective rehosting and behavioral comparison if plaintext is obtained.
+1. Cross-camera/cross-version Sony OSS differential.
+2. Recovery of one proprietary CXD90057 executable/library.
+3. Search for firmware earlier than the normalized seven-image corpus.
+4. Selective rehosting and behavioral comparison if plaintext is obtained.
 
 ## Hardware assumption
 

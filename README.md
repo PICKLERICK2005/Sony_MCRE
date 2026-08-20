@@ -60,13 +60,9 @@ Firmware hunt/                  <- repository root
 |   |-- Ghidra/QEMU/scratch work
 |   `-- ...
 |
-|-- source_files/               <- vendor inputs; contents gitignored
-|   |-- BODYDATA.DAT
-|   |-- elpspacc.tar.gz
-|   |-- linux-kernel.tar.gz
-|   |-- Update_ILMEFX3V300.dmg
-|   |-- Update_ILMEFX3V300.zip
-|   |
+|-- source_files/               <- pristine vendor inputs; contents gitignored
+|   |-- firmware/<model>/<version>/
+|   |-- oss/<model>/<version>/
 |   |-- README.md               <- tracked
 |   |-- SHA256SUMS.txt          <- tracked
 |   `-- manifest.json           <- tracked
