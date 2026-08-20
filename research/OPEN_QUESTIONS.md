@@ -25,15 +25,18 @@
 10. Did any Sony OSS release expose more proprietary crypto glue?
 11. Can one proprietary Sony ELF/shared library be recovered without solving the full
     FDAT body?
-12. Are any official updater/recovery packages materially different in plaintext
+12. Which proprietary component instantiates the generic UDIF interfaces or consumes
+    the CXD90057 PCIe endpoint helpers?
+13. What do the unresolved `RE` and `KEP` names in the SPAcc comment mean?
+14. Are any official updater/recovery packages materially different in plaintext
     exposure?
 
 ## Emulation
 
-13. Which camera-control responsibilities live in Linux userspace versus Sony AV/real-
+15. Which camera-control responsibilities live in Linux userspace versus Sony AV/real-
     time software?
-14. What IPC boundary joins those environments?
-15. What minimum set of Sony services/device stubs would be required to rehost a useful
+16. What IPC boundary joins those environments?
+17. What minimum set of Sony services/device stubs would be required to rehost a useful
     camera-control process?
-16. Which recovered behaviors materially improve CrSDKPy/SPTFS beyond the existing
+18. Which recovered behaviors materially improve CrSDKPy/SPTFS beyond the existing
     deterministic simulator?

@@ -22,6 +22,7 @@
 | RM-019 | Issue #300 most likely refers to an unavailable CXD90057 custom updater-shell payload, not decrypted firmware plaintext, an FDAT body key, or a CXD90057 decryptor. | **INFERRED** |
 | RM-020 | Six official Sony OSS kernels expose a common CXD90057 DTS, UDIF, PCIe, clock/reset, DMA, and SPAcc platform. | **CONFIRMED-PUBLIC** |
 | RM-021 | The compared kernels expose no camera-control protocol, proprietary plaintext component, or secure-key provisioning caller. | **OBSERVED** |
+| RM-022 | The nearest realistic plaintext boundary is a recovered proprietary Linux component at the UDIF/PCIe/SPAcc interface. | **INFERRED** |
 
 When a claim changes status, update both this manifest and its detailed finding.
 
